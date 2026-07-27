@@ -1,0 +1,21 @@
+{
+  "name": "gmail-ai-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A security-conscious weekly Gmail classification and summary assistant.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.ts",
+    "check:runtime": "node --check src/index.ts",
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
